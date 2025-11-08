@@ -1,0 +1,8 @@
+Hello! This is a test file created by Claude.
+
+Created on: 2025-11-08
+Location: /home/user/prviapp
+
+If you can see this file, it means I can successfully create files in your project directory!
+
+Feel free to delete this file whenever you want.
